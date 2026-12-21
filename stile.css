@@ -1,0 +1,54 @@
+*{box-sizing:border-box}
+:root{--ink:#203d34;--rust:#994a31;--paper:#fbf8f0;--line:#c8c8b7;--tint:#eee5d6}
+.n1{--tint:#e2ebdd}.n2{--tint:#eee1da}
+body{margin:auto;width:min(1140px,91%);background:var(--paper);color:var(--ink);font:18px/1.6 Georgia,serif}
+a{color:inherit;text-decoration:none}
+a:hover,summary:hover{color:var(--rust);text-decoration:underline;text-underline-offset:4px}
+.top,footer,nav,nav a,.brand,.more a{display:flex;align-items:center}
+.top,footer,.brand{justify-content:space-between}
+.top,footer,nav,.button,figcaption,b,summary{font:600 14px/1.4 Arial,sans-serif}
+.top{border-bottom:1px solid var(--line);padding:11px 0}
+.top>a:nth-child(2){margin:0 auto 0 25px}
+nav{gap:12px}nav a{gap:5px;border-bottom:2px solid transparent;padding:5px 1px}
+nav .on{border-color:var(--rust)}
+svg{box-shadow:0 0 0 1px #0001}
+.brand{padding:10px 0 17px;border-bottom:3px double var(--ink);margin-bottom:20px}
+.brand a{font-size:clamp(50px,7vw,95px);letter-spacing:-.065em;line-height:1;text-decoration:none}
+.brand a:after{content:'✽';font-size:.39em;color:var(--rust);vertical-align:top;margin-left:.23em}
+.brand span{font-size:clamp(17px,2vw,24px);font-style:italic;max-width:38%;text-align:right;line-height:1.2}
+.hero,.more{display:grid;grid-template-columns:1fr 1fr}
+.hero{background:var(--tint);position:relative}
+figure{margin:0;position:relative;background:#d9d2c1}
+figure img{display:block;width:100%;height:100%;position:absolute;object-fit:cover}
+.n1 figure img,.n2 figure img{object-fit:contain}
+figcaption{position:absolute;bottom:0;background:var(--paper);padding:7px 13px;font-size:11px;letter-spacing:.07em}
+.intro{align-self:center;padding:clamp(32px,5vw,76px) 10%;min-height:min(46vw,535px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+h1,h2{font-weight:400;line-height:1.03;letter-spacing:-.045em;text-wrap:balance}
+h1{font-size:clamp(44px,5.3vw,75px);margin:24px 0 0}
+em,b{color:var(--rust)}b{font-size:12px;letter-spacing:.15em;text-transform:uppercase}
+.intro p{font-size:clamp(18px,1.65vw,23px);line-height:1.46;margin:23px 0 32px}
+.button{background:var(--ink);color:white;padding:15px 25px;letter-spacing:.02em}
+.button:hover{background:var(--rust);color:white;text-decoration:none}
+.text{max-width:670px;margin:55px auto;font-size:21px}
+h2{font-size:clamp(29px,3vw,42px);margin:33px 0 12px}
+.text p{margin:0 0 24px}
+aside{padding:24px;background:var(--tint);font-size:18px}aside p{font:15px/1.6 Arial,sans-serif;margin:12px 0 0!important}
+.text a{text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
+summary{cursor:pointer;padding:18px 0}details p{font-size:17px}
+.rule{display:flex;align-items:center;gap:22px;font-style:italic;margin:42px 0 26px}
+.rule:after{content:'';flex:1;border-top:1px solid var(--line)}
+.more{gap:4%}.more a{gap:6%}.more img{width:37%;aspect-ratio:4/5;object-fit:cover}
+.more h2{margin:10px 0 16px;font-size:clamp(26px,2.7vw,38px)}
+footer{margin-top:52px;padding:24px 0 42px;border-top:3px double var(--ink)}
+@media(max-width:740px){
+.top{flex-wrap:wrap;gap:8px;font-size:12px}.top>a:nth-child(2){margin:0 0 0 auto}nav{width:100%;justify-content:center;gap:20px}
+.brand{flex-direction:column;gap:10px;margin-bottom:12px}.brand span{max-width:100%;text-align:center}.brand a{font-size:14vw}
+.hero,.more{grid-template-columns:1fr}.more{gap:26px}
+figure{height:min(78vw,420px)}.n1 figure,.n2 figure{height:min(113vw,490px)}
+.intro{padding:26px 7% 32px}.intro p{margin:15px 0 22px}h1{margin-top:13px;font-size:clamp(39px,10.6vw,61px)}
+.text{font-size:19px;margin:35px auto}footer{font-size:12px;gap:12px;flex-wrap:wrap}b{letter-spacing:.09em;font-size:11px}}
+.player{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:20px 5%;border-bottom:1px solid var(--line)}
+.player strong{display:block;font:italic 26px Georgia,serif}.player audio{width:min(100%,360px);height:44px}
+blockquote{margin:38px 0;padding:24px 0;border-block:1px solid var(--line);font:italic 1.47em/1.26 Georgia,serif;color:var(--rust)}
+.guide{background:var(--tint);padding:26px 6% 6px;margin:32px 0}.guide h3{margin:18px 0 6px;font-weight:400;font-size:1.28em}.guide p{font-size:.92em}.guide small{font:bold 14px Arial,sans-serif;color:var(--rust);margin-right:8px}.refs{font:15px/1.6 Arial,sans-serif}.n2 h1{font-size:clamp(34px,4.6vw,66px)}
+.top span{font:italic 16px Georgia,serif}.n1 figure img,.n2 figure img{object-fit:cover}figure img{object-position:center}@media(max-width:740px){.n1 figure,.n2 figure,figure{height:min(91vw,500px)}}
